@@ -13,7 +13,7 @@ public class Tarefa {
     Tarefa(int id, String descricao, String dataCriacao, String status, String prazoFinal, String urgencia) {
 
         if (id < 0) {
-            throw new IllegalArgumentException("O ID deve ser positivo.");
+            throw new IllegalArgumentException("O ID da tarefa não pode ser negativo.");
         }
 
         if (descricao.length() < 5 || descricao.isBlank()) {
